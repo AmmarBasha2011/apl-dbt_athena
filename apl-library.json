@@ -1,0 +1,20 @@
+{
+  "name": "dbt_athena",
+  "package": "dbt-athena",
+  "version": "1.0.0",
+  "title": "مكتبة dbt_athena للغة APL",
+  "description": "مكتبة dbt_athena للغة APL. كلمات عربية للغة APL تلف حزمة dbt.",
+  "entry": "dbt_athena_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dbt-athena"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dbt_athena"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dbt_athena"
+}
