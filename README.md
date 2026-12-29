@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة dbt_athena للغة APL
 
 مكتبة dbt_athena للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dbt`.
